@@ -1,4 +1,4 @@
-/* ------------Цвета (Gaming Dark)------------- */
+/* ------------Цвета------------- */
 
 :root {
   --bg-main: #0f1117;          
@@ -137,7 +137,12 @@ nav {
   color: var(--text-muted);
 }
 
-/* ------------Карточка игры------------- */
+/* ------------Каталог и карточка игры------------- */
+
+.catalog-game {
+  font-weight: 800;
+  font-size: 36px;
+}
 
 .games-grid {
     display: grid;
@@ -193,10 +198,100 @@ nav {
 }
 
 .game-description {
-    margin: 0;
+    margin: 0 0 16px 0;
     font-size: 0.9rem;
     line-height: 1.5;
     color: var(--text-muted);
+}
+
+.more-details-link {
+    display: inline-block;
+    margin-top: auto;
+    padding: 10px 16px;
+    background-color: var(--accent-primary);
+    color: var(--text-light);
+    text-decoration: none;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.more-details-link:hover {
+    background-color: var(--accent-hover);
+    transform: translateY(-2px);
+}
+
+/* ------------Страница конкретной игры------------- */
+
+.game-details {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  padding: 8px 16px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--text-light);
+  border-color: var(--accent-primary);
+}
+
+.game-details-content {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  padding: 28px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  align-items: start;
+}
+
+.game-details-poster {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 12px;
+  background-color: var(--bg-main);
+  display: block;
+}
+
+.game-details-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.game-details-title {
+  margin: 0 0 12px 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-light);
+}
+
+.game-details-description {
+  margin: 12px 0 0 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+@media (max-width: 720px) {
+  .game-details-content {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ------------Footer------------- */

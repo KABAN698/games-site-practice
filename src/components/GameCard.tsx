@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import { games } from "../data/game"
 
 export function GameCard() {
@@ -9,6 +10,9 @@ export function GameCard() {
           <h2 className="game-title">{game.title}</h2>
           <span className="game-year">{game.year}</span>
           <p className="game-description">{game.description}</p>
+          <Link className="more-details-link" to={`/catalog/${game.id}`}>
+            Подробнее
+          </Link>
         </div>
       ))}
     </div>

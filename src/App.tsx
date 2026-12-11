@@ -4,6 +4,7 @@ import { CatalogPage } from "./pages/CatalogPage"
 import { HomePage } from "./pages/HomePage"
 import { Navbar } from './components/Navbar'
 import { Footer } from './components/Footer'
+import { GameDetailsPage } from './pages/GameDetailsPage'
 
 function App() {
  
@@ -14,6 +15,7 @@ function App() {
         <Routes>
           <Route path='/' element={<HomePage/>}/>
           <Route path="/catalog" element={<CatalogPage />} />
+          <Route path='/catalog/:id' element={<GameDetailsPage />}/>
         </Routes>
           <Footer/>
       </BrowserRouter>
