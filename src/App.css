@@ -143,6 +143,7 @@ nav {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 24px;
+    margin-bottom: 80px;
 }
 
 .game-card {
@@ -163,7 +164,7 @@ nav {
 
 .game-poster {
     width: 100%;
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 4 / 3;
     object-fit: cover;
     display: block;
     border-radius: 10px;
@@ -196,4 +197,17 @@ nav {
     font-size: 0.9rem;
     line-height: 1.5;
     color: var(--text-muted);
+}
+
+/* ------------Footer------------- */
+
+.footer {
+  margin-top: 64px;
+  padding: 20px 24px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
 }
