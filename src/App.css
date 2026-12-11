@@ -50,6 +50,29 @@ nav {
     background-color: var(--accent-primary);
 }
 
+.search-input {
+  margin-left: auto;
+  padding: 8px 14px;
+  width: 220px;
+  background-color: var(--bg-main);
+  color: var(--text-light);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: var(--text-muted);
+}
+
+.search-input:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
 /* ------------Главная страница------------- */
 
 .home-page {
